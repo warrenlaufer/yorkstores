@@ -67,6 +67,7 @@ export default async function AdminPage() {
         </div>
         <a href="/api/export/admin" className={styles.exportBtn}>⬇ Download CSV</a>
         <a href="/dashboard/admin/boxes" className={styles.exportBtn}>🔍 Box Inspector</a>
+        <a href="/dashboard/admin/shutdown" className={styles.exportBtn}>⏸ Shutdown Report</a>
       </div>
 
       <div className={styles.statsGrid}>
